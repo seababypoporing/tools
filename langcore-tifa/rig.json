@@ -745,7 +745,7 @@
       "src": "./parts/mouth_cavity.png",
       "bounds": {
         "x": 415,
-        "y": 196,
+        "y": 156,
         "w": 37,
         "h": 19
       },
@@ -767,7 +767,7 @@
       "src": "./parts/mouth_tongue.png",
       "bounds": {
         "x": 419,
-        "y": 204,
+        "y": 164,
         "w": 29,
         "h": 11
       },
@@ -790,7 +790,7 @@
       "src": "./parts/mouth_teeth.png",
       "bounds": {
         "x": 420,
-        "y": 196,
+        "y": 156,
         "w": 27,
         "h": 9
       },
@@ -813,7 +813,7 @@
       "src": "./parts/mouth_lip_open.png",
       "bounds": {
         "x": 413,
-        "y": 194,
+        "y": 154,
         "w": 41,
         "h": 23
       },
