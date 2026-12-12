@@ -522,8 +522,8 @@
       "meshRows": 6,
       "src": "./parts/eye_R_starry.png",
       "bounds": {
-        "x": 392,
-        "y": 104,
+        "x": 397,
+        "y": 98,
         "w": 35,
         "h": 35
       },
@@ -544,8 +544,8 @@
       "meshRows": 6,
       "src": "./parts/eye_L_starry.png",
       "bounds": {
-        "x": 458,
-        "y": 101,
+        "x": 453,
+        "y": 95,
         "w": 35,
         "h": 35
       },
