@@ -16,6 +16,18 @@
     "bangsShadow": {
       "alpha": 0.12,
       "offsetY": 6
+    },
+    "eyeGaze": {
+      "irisX": 4.4,
+      "irisUpY": 2.4,
+      "irisDownY": 3.2,
+      "pupilX": 10.4,
+      "pupilUpY": 6.6,
+      "pupilDownY": 5.4,
+      "highlightMainX": 4.4,
+      "highlightMainY": 2.8,
+      "highlightSubX": 4.4,
+      "highlightSubY": 2.8
     }
   },
   "license": "Fan-made, non-commercial. Tifa Lockhart (c) Square Enix.",
