@@ -523,7 +523,7 @@
       "src": "./parts/eye_R_starry.png",
       "bounds": {
         "x": 375,
-        "y": 118,
+        "y": 73,
         "w": 70,
         "h": 70
       },
@@ -545,7 +545,7 @@
       "src": "./parts/eye_L_starry.png",
       "bounds": {
         "x": 441,
-        "y": 115,
+        "y": 70,
         "w": 70,
         "h": 70
       },
