@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "name": "tools",
+  "description": "Wu's tools",
+  "author": "seababypoporing",
+  "license": "See langcore-tifa pack license",
+  "characters": [
+    { "pack": "langcore-tifa/pack.json" }
+  ]
+}

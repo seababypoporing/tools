@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "tifa",
+  "order": 1,
+  "accent": "#C0392B",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 6
+    }
+  },
+  "license": "Fan-made, non-commercial. Tifa Lockhart (c) Square Enix.",
+  "i18n": {
+    "zh-CN": {
+      "name": "蒂法",
+      "studioTitle": "蒂法 Studio",
+      "tagline": "蒂法 · 免費裁切版",
+      "featureHint": "黑長髮、白上衣、黑裙、紅靴，支援眨眼、口型",
+      "keywords": "蒂法 Tifa tifa 蒂法 換蒂法 switch character"
+    },
+    "zh-TW": {
+      "name": "蒂法",
+      "studioTitle": "蒂法 Studio",
+      "tagline": "蒂法 · 免費裁切版",
+      "featureHint": "黑長髮、白上衣、黑裙、紅靴，支援眨眼、口型",
+      "keywords": "蒂法 Tifa tifa 蒂法 換蒂法 switch character"
+    },
+    "en": {
+      "name": "Tifa",
+      "studioTitle": "Tifa Studio",
+      "tagline": "Tifa · Free Cut Version",
+      "featureHint": "Black hair, white top, black skirt, red boots; blinking and lip sync",
+      "keywords": "Tifa tifa switch character"
+    }
+  }
+}
