@@ -46,8 +46,8 @@
       "group": "hair",
       "zIndex": 0,
       "pivot": [
-        0.501157,
-        0.24349
+        0.5,
+        0.117
       ],
       "meshCols": 16,
       "meshRows": 14,
@@ -68,8 +68,8 @@
       "group": "body",
       "zIndex": 1,
       "pivot": [
-        0.363426,
-        0.394531
+        0.36,
+        0.21
       ],
       "meshCols": 10,
       "meshRows": 14,
@@ -90,8 +90,8 @@
       "group": "body",
       "zIndex": 2,
       "pivot": [
-        0.641782,
-        0.404514
+        0.64,
+        0.21
       ],
       "meshCols": 10,
       "meshRows": 14,
@@ -112,8 +112,8 @@
       "group": "body",
       "zIndex": 3,
       "pivot": [
-        0.504051,
-        0.573351
+        0.5,
+        0.32
       ],
       "meshCols": 16,
       "meshRows": 36,
@@ -134,8 +134,8 @@
       "group": "body",
       "zIndex": 4,
       "pivot": [
-        0.500579,
-        0.195747
+        0.5,
+        0.19
       ],
       "meshCols": 6,
       "meshRows": 4,
@@ -157,8 +157,8 @@
       "group": "body",
       "zIndex": 5,
       "pivot": [
-        0.504051,
-        0.458333
+        0.5,
+        0.42
       ],
       "meshCols": 16,
       "meshRows": 14,
@@ -179,8 +179,8 @@
       "group": "body",
       "zIndex": 6,
       "pivot": [
-        0.504051,
-        0.289062
+        0.5,
+        0.28
       ],
       "meshCols": 14,
       "meshRows": 12,
@@ -245,17 +245,17 @@
       "group": "head",
       "zIndex": 9,
       "pivot": [
-        0.407986,
-        0.141927
+        0.0,
+        0.0
       ],
       "meshCols": 4,
       "meshRows": 4,
       "src": "./parts/ear_R.png",
       "bounds": {
-        "x": 346,
-        "y": 145,
-        "w": 13,
-        "h": 37
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
       },
       "visible": true,
       "opacity": 1
@@ -267,17 +267,17 @@
       "group": "head",
       "zIndex": 10,
       "pivot": [
-        0.592014,
-        0.141927
+        0.0,
+        0.0
       ],
       "meshCols": 4,
       "meshRows": 4,
       "src": "./parts/ear_L.png",
       "bounds": {
-        "x": 505,
-        "y": 145,
-        "w": 13,
-        "h": 37
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
       },
       "visible": true,
       "opacity": 1
@@ -289,8 +289,8 @@
       "group": "head",
       "zIndex": 11,
       "pivot": [
-        0.501157,
-        0.117622
+        0.5,
+        0.190972
       ],
       "meshCols": 14,
       "meshRows": 14,
@@ -469,8 +469,8 @@
       "group": "face",
       "zIndex": 19,
       "pivot": [
-        0.000579,
-        0.000434
+        0.0,
+        0.0
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -492,8 +492,8 @@
       "group": "face",
       "zIndex": 20,
       "pivot": [
-        0.000579,
-        0.000434
+        0.0,
+        0.0
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -737,8 +737,8 @@
       "group": "face",
       "zIndex": 31,
       "pivot": [
-        0.501736,
-        0.178385
+        0.5,
+        0.176215
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -759,8 +759,8 @@
       "group": "face",
       "zIndex": 32,
       "pivot": [
-        0.501736,
-        0.181858
+        0.5,
+        0.176215
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -782,8 +782,8 @@
       "group": "face",
       "zIndex": 33,
       "pivot": [
-        0.501736,
-        0.174045
+        0.5,
+        0.176215
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -805,8 +805,8 @@
       "group": "face",
       "zIndex": 34,
       "pivot": [
-        0.501736,
-        0.178385
+        0.5,
+        0.176215
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -827,8 +827,8 @@
       "group": "face",
       "zIndex": 35,
       "pivot": [
-        0.501736,
-        0.177517
+        0.5,
+        0.176215
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -849,8 +849,8 @@
       "group": "face",
       "zIndex": 36,
       "pivot": [
-        0.501157,
-        0.175347
+        0.5,
+        0.176215
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -916,7 +916,7 @@
       "zIndex": 39,
       "pivot": [
         0.391204,
-        0.291233
+        0.117
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -938,7 +938,7 @@
       "zIndex": 40,
       "pivot": [
         0.616898,
-        0.291233
+        0.117
       ],
       "meshCols": 6,
       "meshRows": 6,
@@ -959,8 +959,8 @@
       "group": "hair",
       "zIndex": 41,
       "pivot": [
-        0.501736,
-        0.09158
+        0.5,
+        0.117
       ],
       "meshCols": 6,
       "meshRows": 6,
