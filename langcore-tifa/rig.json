@@ -522,10 +522,10 @@
       "meshRows": 6,
       "src": "./parts/eye_R_starry.png",
       "bounds": {
-        "x": 375,
-        "y": 73,
-        "w": 70,
-        "h": 70
+        "x": 392,
+        "y": 135,
+        "w": 35,
+        "h": 35
       },
       "visible": true,
       "opacity": 1
@@ -544,10 +544,10 @@
       "meshRows": 6,
       "src": "./parts/eye_L_starry.png",
       "bounds": {
-        "x": 441,
-        "y": 70,
-        "w": 70,
-        "h": 70
+        "x": 458,
+        "y": 132,
+        "w": 35,
+        "h": 35
       },
       "visible": true,
       "opacity": 1
