@@ -916,8 +916,8 @@
         0.391204,
         0.117
       ],
-      "meshCols": 6,
-      "meshRows": 6,
+      "meshCols": 10,
+      "meshRows": 14,
       "src": "./parts/hair_side_R.png",
       "bounds": {
         "x": 285,
@@ -938,8 +938,8 @@
         0.616898,
         0.117
       ],
-      "meshCols": 6,
-      "meshRows": 6,
+      "meshCols": 10,
+      "meshRows": 14,
       "src": "./parts/hair_side_L.png",
       "bounds": {
         "x": 480,
@@ -960,8 +960,8 @@
         0.5,
         0.117
       ],
-      "meshCols": 6,
-      "meshRows": 6,
+      "meshCols": 14,
+      "meshRows": 12,
       "src": "./parts/hair_bangs.png",
       "bounds": {
         "x": 357,
